@@ -1,4 +1,4 @@
-![](https://i.vimeocdn.com/portrait/10044107_300x300.jpg)
+![](https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/logowhite.png)
 
 Welcome to the Caddisfly wiki!
 
