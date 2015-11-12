@@ -4,6 +4,9 @@ You can download a printable version of this page here: [Capsule Assembly Manual
 
 If you do not have all the parts, refer to this folder: [Reagent Capsule Components](https://github.com/akvo/caddisfly-hardware-colorimetry/tree/master/Reagent_test/Capsule)
 
+<img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Capsule%20Assembly%20Manual%20full%201.png" width="600">
+<img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Capsule%20Assembly%20Manual%20full%202.png" width="600">
+
 <img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Step%202%20capsule.PNG" width="300">
 <img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Step%203%20Capsule.PNG" width="300">
 
