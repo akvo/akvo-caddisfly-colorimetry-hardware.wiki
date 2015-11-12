@@ -5,6 +5,6 @@ If you do not have all the parts, refer to this folder: [Reagent Capsule Compone
 <img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Capsule%20Assembly%20Manual%20full%201.png" width="700">
 <img src="https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/images%20for%20wiki/Capsule%20Assembly%20Manual%20full%202.png" width="700">
 
+Additional Notes:
 The O-ring specifications are: 4mm ID, 1.78mm thickness. 
-
 Do not reuse a syringe for filling, as will contaminate the reagent.
