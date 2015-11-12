@@ -1,5 +1,4 @@
-You can download  printable version of this page here: [Test Chamber Assembly Manual](https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/Cartridge%20Assembly%20Manual.pdf)
-
+You can download  printable version of this manual here: [Test Chamber Assembly Manual](https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/Cartridge%20Assembly%20Manual.pdf)
 If you do not have all the parts, refer to this folder: [Test Chamber Components](https://github.com/akvo/caddisfly-hardware-colorimetry/tree/master/Reagent_test/Test_Chamber)
 
 
